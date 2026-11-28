@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/ritikgusain-dev/leet-code/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/ritikgusain-dev/leet-code/tree/master/0070-climbing-stairs) |
 | [0367-valid-perfect-square](https://github.com/ritikgusain-dev/leet-code/tree/master/0367-valid-perfect-square) |
+| [1925-count-square-sum-triples](https://github.com/ritikgusain-dev/leet-code/tree/master/1925-count-square-sum-triples) |
 ## Matrix
 |  |
 | ------- |
@@ -284,4 +285,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/ritikgusain-dev/leet-code/tree/master/0547-number-of-provinces) |
+## Enumeration
+|  |
+| ------- |
+| [1925-count-square-sum-triples](https://github.com/ritikgusain-dev/leet-code/tree/master/1925-count-square-sum-triples) |
 <!---LeetCode Topics End-->
