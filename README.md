@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ritikgusain-dev/leet-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/ritikgusain-dev/leet-code/tree/master/0058-length-of-last-word) |
 | [0139-word-break](https://github.com/ritikgusain-dev/leet-code/tree/master/0139-word-break) |
+| [0171-excel-sheet-column-number](https://github.com/ritikgusain-dev/leet-code/tree/master/0171-excel-sheet-column-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/ritikgusain-dev/leet-code/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/ritikgusain-dev/leet-code/tree/master/0242-valid-anagram) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/ritikgusain-dev/leet-code/tree/master/3042-count-prefix-and-suffix-pairs-i) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/ritikgusain-dev/leet-code/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/ritikgusain-dev/leet-code/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/ritikgusain-dev/leet-code/tree/master/0070-climbing-stairs) |
+| [0171-excel-sheet-column-number](https://github.com/ritikgusain-dev/leet-code/tree/master/0171-excel-sheet-column-number) |
 | [0367-valid-perfect-square](https://github.com/ritikgusain-dev/leet-code/tree/master/0367-valid-perfect-square) |
 | [1925-count-square-sum-triples](https://github.com/ritikgusain-dev/leet-code/tree/master/1925-count-square-sum-triples) |
 ## Matrix
