@@ -12,6 +12,7 @@ public:
         // for(int i=0;i<n;i++) ans+=min(lmax[i],rmax[i])-height[i];
         // return ans;
         // CONSTANT SPACE 
+        // BETWEEN LMAX AND RIGHTMAX , THE SMALLER VALUE AMONG LMAX AND RMAX WILL DECIDE KI KITNA WATER TRAP HOGA FOR CURRENT BAR, AND CURRENT BAR L YA R M SE EK HAI, L WALA BAR TAB CURRENT BAR BANEGA JAB LMAX WILL BE SMALLER , SIMILARLY R BAR WILL BECOME THE CURRENT BAR WHEN RMAX WILL BE SMALLER.
         int l = 0;
         int r = n-1;
         int lmax = 0;
