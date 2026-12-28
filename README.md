@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/ritikgusain-dev/leet-code/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/ritikgusain-dev/leet-code/tree/master/0746-min-cost-climbing-stairs) |
 | [0875-koko-eating-bananas](https://github.com/ritikgusain-dev/leet-code/tree/master/0875-koko-eating-bananas) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/ritikgusain-dev/leet-code/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1552-magnetic-force-between-two-balls](https://github.com/ritikgusain-dev/leet-code/tree/master/1552-magnetic-force-between-two-balls) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/ritikgusain-dev/leet-code/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ritikgusain-dev/leet-code/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/ritikgusain-dev/leet-code/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/ritikgusain-dev/leet-code/tree/master/0054-spiral-matrix) |
 | [0733-flood-fill](https://github.com/ritikgusain-dev/leet-code/tree/master/0733-flood-fill) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/ritikgusain-dev/leet-code/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/ritikgusain-dev/leet-code/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ritikgusain-dev/leet-code/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/ritikgusain-dev/leet-code/tree/master/0733-flood-fill) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/ritikgusain-dev/leet-code/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Binary Tree
 |  |
 | ------- |
