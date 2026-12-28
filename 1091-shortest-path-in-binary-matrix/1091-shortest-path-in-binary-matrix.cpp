@@ -1,4 +1,4 @@
-
+// BFS guarantees that whenever we process a cell and explore its neighbours, we have already reached that cell through the shortest possible path from the source. Therefore, the first time a cell is discovered, its shortest distance is established, and we can mark it visited immediately.
 class Solution {
 public:
     bool isSafe(int x, int y, int m, int n) {
